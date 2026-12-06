@@ -1249,3 +1249,11 @@ html.dark #application-form input[type="radio"],
 html.dark #application-form input[type="checkbox"] {
     accent-color: var(--gold);
 }
+
+html:not(.dark) .consultation-sentence-list > li:nth-child(even) {
+    color: #9A6B00;
+}
+
+html.dark .consultation-sentence-list > li:nth-child(even) {
+    color: var(--gold);
+}
